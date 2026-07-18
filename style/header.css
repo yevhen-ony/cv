@@ -1,0 +1,38 @@
+.header {
+    text-align: right;
+}
+
+.name {
+    margin: 0;
+    line-height: 1.1;
+}
+
+.role {
+    margin: 0.15rem 0 0.5rem;
+    line-height: 1.2;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.contacts {
+    display: grid;
+    grid-template-columns: max-content max-content;
+    justify-content: end;
+    column-gap: 0.75rem;
+    row-gap: 0.25rem;
+    margin: 0;
+}
+
+.contacts dt,
+.contacts dd {
+    margin: 0;
+}
+
+.contacts dt {
+    text-align: right;
+    font-weight: 600;
+}
+
+.contacts dd {
+    text-align: left;
+}

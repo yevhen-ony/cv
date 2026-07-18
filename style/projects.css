@@ -1,0 +1,31 @@
+.project {
+    margin-bottom: 0.8rem;
+    break-inside: avoid;
+}
+
+.project h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.2;
+}
+
+.project-overview {
+    margin: 0.3rem 0;
+}
+
+.project-achievements {
+    margin: 0 0 0.15rem;
+}
+
+.project ul {
+    margin: 0;
+    padding-left: 1.1rem;
+}
+
+.project li {
+    margin-bottom: 0.15rem;
+}
+
+.project-tech {
+    margin: 0.3rem 0 0;
+}

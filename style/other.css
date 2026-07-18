@@ -1,0 +1,15 @@
+.certifications ul,
+.languages ul {
+    margin: 0;
+    padding-left: 1.1rem;
+}
+
+.certifications li,
+.languages li {
+    margin-bottom: 0.15rem;
+}
+
+.certifications li:last-child,
+.languages li:last-child {
+    margin-bottom: 0;
+}
